@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mustapha Opziye - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff7b00',
+                        secondary: '#1a1a1a',
+                        dark: '#0f0f0f',
+                        card: '#1f1f1f'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f0f;
+            color: white;
+        }
+
+        .blob {
+            position: absolute;
+            filter: blur(80px);
+            opacity: 0.4;
+            z-index: -1;
+        }
+    </style>
+</head>
+
+<body class="bg-dark text-white relative overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-dark/90 backdrop-blur-sm border-b border-gray-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div
+                    class="flex-shrink-0 font-bold text-2xl text-primary cursor-pointer hover:scale-105 transition-transform duration-300">
+                    DevPortfolio</div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6">
+                        <a href="#home"
+                            class="group relative px-3 py-2 text-sm font-medium transition-colors hover:text-primary">
+                            Home
+                            <span
+                                class="absolute inset-x-0 bottom-0 h-0.5 bg-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                        <a href="#services"
+                            class="group relative px-3 py-2 text-sm font-medium transition-colors hover:text-primary">
+                            Services
+                            <span
+                                class="absolute inset-x-0 bottom-0 h-0.5 bg-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                        <a href="#skills"
+                            class="group relative px-3 py-2 text-sm font-medium transition-colors hover:text-primary">
+                            Skills
+                            <span
+                                class="absolute inset-x-0 bottom-0 h-0.5 bg-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                        <a href="#projects"
+                            class="group relative px-3 py-2 text-sm font-medium transition-colors hover:text-primary">
+                            Projects
+                            <span
+                                class="absolute inset-x-0 bottom-0 h-0.5 bg-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                        <a href="#contact"
+                            class="group relative px-3 py-2 text-sm font-medium transition-colors hover:text-primary">
+                            Contact
+                            <span
+                                class="absolute inset-x-0 bottom-0 h-0.5 bg-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="#contact"
+                        class="bg-primary hover:bg-orange-600 text-white px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 hover:shadow-lg hover:shadow-primary/25 active:scale-95">Let's
+                        Talk</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn"
+                        class="text-white hover:text-primary focus:outline-none transition-colors duration-300">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-dark border-b border-gray-800 absolute w-full left-0 top-16 shadow-2xl">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-primary hover:bg-gray-800 transition-colors duration-300">Home</a>
+                <a href="#services"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-primary hover:bg-gray-800 transition-colors duration-300">Services</a>
+                <a href="#skills"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-primary hover:bg-gray-800 transition-colors duration-300">Skills</a>
+                <a href="#projects"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-primary hover:bg-gray-800 transition-colors duration-300">Projects</a>
+                <a href="#contact"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-primary hover:bg-gray-800 transition-colors duration-300">Contact</a>
+                <div class="pt-4 pb-2">
+                    <a href="#contact"
+                        class="block w-full text-center bg-primary hover:bg-orange-600 text-white px-4 py-3 rounded-md text-base font-medium transition-all duration-300">Let's
+                        Talk</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-16 relative">
+        <div class="blob bg-primary w-96 h-96 rounded-full top-20 right-20"></div>
+        <div class="blob bg-purple-600 w-96 h-96 rounded-full bottom-20 left-20"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 space-y-6">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight">Hi, I'm <span
+                        class="text-primary">T O F A</span> </h1>
+                <p class="text-xl text-gray-400">Full-Stack Developer & UI/UX Enthusiast. I craft digital solutions that
+                    combine cutting-edge technology with beautiful design.</p>
+                <div class="flex space-x-4">
+                    <a href="#contact"
+                        class="bg-primary hover:bg-orange-600 text-white px-8 py-3 rounded-full font-semibold transition shadow-lg shadow-orange-500/30">Contact
+                        Me</a>
+                    <a href="#"
+                        class="border border-gray-600 hover:border-primary hover:text-primary px-8 py-3 rounded-full font-semibold transition">Download
+                        CV</a>
+                </div>
+                <div class="flex space-x-8 pt-8 text-gray-400">
+                    <div class="text-center">
+                        <span class="block text-2xl font-bold text-white">50+</span> Projects
+                    </div>
+                    <div class="text-center">
+                        <span class="block text-2xl font-bold text-white">3+</span> Years
+                    </div>
+                    <div class="text-center">
+                        <span class="block text-2xl font-bold text-white">40+</span> Clients
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 relative flex justify-center">
+                <div class="relative w-80 h-80 md:w-96 md:h-96">
+                    <div
+                        class="absolute inset-0 bg-primary rounded-tr-[100px] rounded-bl-[100px] opacity-20 transform rotate-6">
+                    </div>
+                    <img src="assets/img/heero.png" alt="Mustapha Opziye"
+                        class="relative mt-30 w-100 h-100 object-cover rounded-tr-[100px] rounded-bl-[100px] border-4 border-gray-800 shadow-2xl z-10">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-secondary/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">My <span class="text-primary">Services</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Comprehensive digital solutions tailored to your business
+                    needs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div
+                    class="bg-card p-8 rounded-2xl border border-gray-800 hover:border-primary/50 transition duration-300 group hover:-translate-y-2">
+                    <div
+                        class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        &lt;/&gt;
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Web Development</h3>
+                    <p class="text-gray-400">Custom web applications built with modern technologies for optimal
+                        performance.</p>
+                </div>
+                <!-- Service 2 -->
+                <div
+                    class="bg-card p-8 rounded-2xl border border-gray-800 hover:border-primary/50 transition duration-300 group hover:-translate-y-2">
+                    <div
+                        class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        📱
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Mobile Development</h3>
+                    <p class="text-gray-400">Native and cross-platform mobile apps that deliver seamless experiences.
+                    </p>
+                </div>
+                <!-- Service 3 -->
+                <div
+                    class="bg-card p-8 rounded-2xl border border-gray-800 hover:border-primary/50 transition duration-300 group hover:-translate-y-2">
+                    <div
+                        class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        🎨
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">UI/UX Design</h3>
+                    <p class="text-gray-400">User-centered designs that combine aesthetics with functionality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">My <span class="text-primary">Skills</span></h2>
+                <p class="text-gray-400">Technical expertise and professional journey.</p>
+            </div>
+
+            <div id="skills-container" class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Skills injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-secondary/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Featured <span class="text-primary">Projects</span></h2>
+                <p class="text-gray-400">A showcase of my recent work.</p>
+            </div>
+
+            <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Projects injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 relative overflow-hidden">
+        <div class="blob bg-primary w-96 h-96 rounded-full bottom-0 right-0 opacity-20"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">Let's work <span class="text-primary">together</span></h2>
+                    <p class="text-gray-400 mb-8">Have a project in mind? Let's turn your ideas into reality. I'm always
+                        open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div
+                                class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-primary">
+                                📧
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">Email</p>
+                                <p class="text-white font-semibold">mustaphaopziye@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div
+                                class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-primary">
+                                💬
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">WhatsApp</p>
+                                <p class="text-white font-semibold">+252 63 6775288</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-card p-8 rounded-2xl border border-gray-800">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-2">Name</label>
+                            <input type="text" name="name" required
+                                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-2">Email</label>
+                            <input type="email" name="email" required
+                                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-2">Message</label>
+                            <textarea name="message" rows="4" required
+                                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-primary hover:bg-orange-600 text-white font-bold py-3 rounded-lg transition">Send
+                            Message</button>
+                    </form>
+                    <div id="form-feedback" class="mt-4 text-center hidden"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark border-t border-gray-800 py-8 text-center text-gray-500 text-sm">
+        <p>&copy; 2025 Mustapha T O F A. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
